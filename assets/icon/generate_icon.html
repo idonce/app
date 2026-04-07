@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head><title>IdOnce Icon Generator</title></head>
+<body style="background:#1a1a1a;color:white;font-family:sans-serif;text-align:center;padding:40px">
+<h2>IdOnce App Icon</h2>
+<p>Right-click the icon below and "Save Image As" to download the 1024x1024 PNG.</p>
+<canvas id="c" width="1024" height="1024" style="border-radius:224px;max-width:512px"></canvas>
+<br><br>
+<button onclick="download()" style="padding:12px 24px;font-size:16px;cursor:pointer;background:#7c3aed;color:white;border:none;border-radius:8px">Download PNG</button>
+
+<script>
+const c = document.getElementById('c');
+const ctx = c.getContext('2d');
+const W = 1024;
+
+// Background gradient
+const bg = ctx.createLinearGradient(0, 0, W, W);
+bg.addColorStop(0, '#7c3aed');
+bg.addColorStop(1, '#4f46e5');
+
+// Rounded rect background
+ctx.beginPath();
+roundRect(ctx, 0, 0, W, W, 224);
+ctx.fillStyle = bg;
+ctx.fill();
+ctx.clip();
+
+// Shield
+ctx.beginPath();
+ctx.moveTo(512, 180);
+ctx.lineTo(760, 300);
+ctx.quadraticCurveTo(780, 560, 700, 680);
+ctx.quadraticCurveTo(620, 800, 512, 844);
+ctx.quadraticCurveTo(404, 800, 324, 680);
+ctx.quadraticCurveTo(244, 560, 264, 300);
+ctx.closePath();
+
+const sg = ctx.createLinearGradient(512, 180, 512, 844);
+sg.addColorStop(0, 'rgba(255,255,255,0.95)');
+sg.addColorStop(1, 'rgba(224,231,255,0.9)');
+ctx.fillStyle = sg;
+ctx.fill();
+
+// Shield border
+ctx.strokeStyle = 'rgba(255,255,255,0.3)';
+ctx.lineWidth = 4;
+ctx.stroke();
+
+// Head
+ctx.beginPath();
+ctx.arc(512, 420, 64, 0, Math.PI * 2);
+ctx.fillStyle = '#7c3aed';
+ctx.fill();
+
+// Body
+ctx.beginPath();
+roundRect(ctx, 420, 496, 184, 164, 32);
+ctx.fillStyle = '#7c3aed';
+ctx.fill();
+
+// Checkmark
+ctx.beginPath();
+ctx.moveTo(448, 590);
+ctx.lineTo(492, 634);
+ctx.lineTo(584, 542);
+ctx.strokeStyle = '#22c55e';
+ctx.lineWidth = 32;
+ctx.lineCap = 'round';
+ctx.lineJoin = 'round';
+ctx.stroke();
+
+function roundRect(ctx, x, y, w, h, r) {
+  ctx.moveTo(x + r, y);
+  ctx.lineTo(x + w - r, y);
+  ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+  ctx.lineTo(x + w, y + h - r);
+  ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  ctx.lineTo(x + r, y + h);
+  ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+  ctx.lineTo(x, y + r);
+  ctx.quadraticCurveTo(x, y, x + r, y);
+}
+
+function download() {
+  const link = document.createElement('a');
+  link.download = 'idonce_icon_1024.png';
+  link.href = c.toDataURL('image/png');
+  link.click();
+}
+</script>
+</body>
+</html>

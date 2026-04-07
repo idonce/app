@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 1024 1024"
+   width="1024"
+   height="1024"
+   version="1.1"
+   id="svg3"
+   sodipodi:docname="idonce_icon.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   inkscape:export-filename="idonce_icon_1024.png"
+   inkscape:export-xdpi="300"
+   inkscape:export-ydpi="300"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview3"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.44806049"
+     inkscape:cx="354.8628"
+     inkscape:cy="536.75788"
+     inkscape:window-width="1853"
+     inkscape:window-height="1014"
+     inkscape:window-x="1073"
+     inkscape:window-y="248"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg3"
+     inkscape:export-bgcolor="#ffffffff" />
+  <defs
+     id="defs2">
+    <linearGradient
+       id="bg"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0%"
+         stop-color="#8b5cf6"
+         id="stop1" />
+      <stop
+         offset="100%"
+         stop-color="#6d28d9"
+         id="stop2" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded background -->
+  <!-- "id" in white, bold -->
+  <text
+     font-family="'Arial Black', Arial, Helvetica, sans-serif"
+     font-weight="900"
+     font-size="340px"
+     letter-spacing="-12"
+     id="text3"
+     x="11.360202"
+     y="-36.667751"
+     style="font-size:240px;letter-spacing:-20px;fill:#000000"><tspan
+       x="111.36024"
+       y="563.33234"
+       fill="#ffffff"
+       id="tspan2"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:240px;font-family:Damascus;-inkscape-font-specification:'Damascus Bold';letter-spacing:-20px;fill:#000000">id</tspan></text>
+  <!-- Human touch: replace the dot of "i" with a small person-head circle -->
+  <!-- Cover original i-dot area -->
+  <!-- Person head -->
+  <rect
+     style="fill:#ffffff;fill-opacity:0;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+     id="rect3"
+     width="198.96002"
+     height="287.93488"
+     x="825.03998"
+     y="736.06512" />
+  <text
+     font-family="'Arial Black', Arial, Helvetica, sans-serif"
+     font-weight="900"
+     font-size="340px"
+     letter-spacing="-12"
+     id="text3-9"
+     x="231.2821"
+     y="-33.034958"
+     style="font-size:240px;fill:#7c42e8;fill-opacity:1"><tspan
+       x="331.2821"
+       y="566.96515"
+       fill="#ffffff"
+       id="tspan2-3"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:240px;font-family:Damascus;-inkscape-font-specification:'Damascus Bold';fill:#7c42e8;fill-opacity:1">once</tspan></text>
+</svg>

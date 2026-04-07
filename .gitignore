@@ -3,6 +3,7 @@ ios/Runner/GoogleService-Info.plist
 android/app/google-services.json
 *.keystore
 *.jks
+key.properties
 ios/Runner/ExportOptions.plist
 
 # Generated

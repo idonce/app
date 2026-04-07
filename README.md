@@ -94,14 +94,16 @@ Registered in both iOS (`Info.plist`) and Android (`AndroidManifest.xml`):
 
 ## Build for Release
 
+See [DEPLOYMENT.md](DEPLOYMENT.md) for full instructions including signing setup.
+
 ```bash
-# iOS
-flutter build ios --release
+# Android (AAB) → build/app/outputs/bundle/release/app-release.aab
+flutter build appbundle --release
 
-# Android
-flutter build apk --release
+# iOS (IPA) → build/ios/ipa/idonce.ipa
+flutter build ipa --release
 
-# Web
+# Web → build/web/
 flutter build web --release --dart-define=IDONCE_ISSUER_URL=https://www.idonce.com
 ```
 
